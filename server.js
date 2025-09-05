@@ -464,7 +464,6 @@ setInterval(() => {
     }
     
     users.delete(socket.id);
-  });
 
   // Function to handle user leaving a room
   function handleUserLeaving(userId, roomCode) {
@@ -510,7 +509,6 @@ setInterval(() => {
 
     console.log(`${leavingUser.username} left room ${roomCode}`);
   }
-});
 
 // Cleanup empty rooms periodically (every 30 minutes)
 setInterval(() => {
